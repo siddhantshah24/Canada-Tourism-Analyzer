@@ -1,0 +1,32 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Raw data (never commit raw data to git — it's too large)
+data/raw/
+data/shapefiles/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Processed outputs (regeneratable, keep out of git)
+outputs/maps/*.html
+
+# Environment variables
+.env
+*.env
